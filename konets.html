@@ -1,8 +1,13 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>THE MECHANICS OF MAYA · THE END</title><style>
-:root{--gold:#8a6d3b;--bg:#f6f1e7;--tx:#3b2f23;--dim:#8a7a63}
+:root{--gold:#a5731e;--bg:#f6f1e7;--tx:#3a2e24;--dim:#8a7a66}
 *{box-sizing:border-box}
-body{background:var(--bg);color:var(--tx);font:18px/1.75 'PT Serif',Georgia,'Times New Roman',serif;margin:0;padding:0}
-.wrap{max-width:700px;margin:0 auto;padding:40px 22px 60px}
+body{background:var(--bg);color:var(--tx);font:18px/1.75 Georgia,'Times New Roman',serif;margin:0;padding:0}
+.wrap{max-width:700px;margin:0 auto;padding:76px 22px 60px}
+.logo{position:fixed;top:14px;left:14px;z-index:9;opacity:.85}
+.logo:hover{opacity:1}
+.lang{position:fixed;top:16px;right:14px;z-index:9;font:12px/1 sans-serif;letter-spacing:.08em}
+.lang a{color:var(--dim);text-decoration:none}
+.lang a:hover{color:var(--gold)}
 h1{color:var(--gold);text-align:center;letter-spacing:.22em;font-size:21px;font-weight:normal;margin:0 0 8px}
 .sub{text-align:center;color:var(--dim);letter-spacing:.08em;font-size:13px;margin-bottom:26px}
 .epi{text-align:center;font-style:italic;color:var(--dim);margin:0 60px 44px}
@@ -12,14 +17,24 @@ p{margin:0 0 16px}
 .ring a{color:var(--gold);text-decoration:none;margin:0 10px}
 
 .thanks{text-align:center;margin-top:52px}
+.thanks .t{color:var(--gold);font-size:15px;letter-spacing:.14em;margin-bottom:18px;text-transform:uppercase}
 .btn{display:inline-block;padding:14px 36px;border:1px solid var(--gold);border-radius:999px;color:var(--gold);text-decoration:none;letter-spacing:.12em;font-size:14px}
-.btn:hover{background:rgba(138,109,59,.12)}
+.btn:hover{background:rgba(165,115,30,.08)}
 @media(max-width:600px){body{font-size:17px}.epi{margin:0 10px 34px}}
-.langfab{position:fixed;right:14px;bottom:14px;z-index:99;background:#f6f1e7;border:1px solid #8a6d3b;color:#8a6d3b;font:12px/1 'PT Sans',Arial,sans-serif;letter-spacing:.14em;padding:12px 20px;border-radius:999px;text-decoration:none;box-shadow:0 2px 12px rgba(59,47,35,.18)}.langfab:hover{background:#8a6d3b;color:#f6f1e7}
-header{margin-bottom:30px;text-align:center}.brand{color:#8a6d3b;text-decoration:none;font:13px 'PT Sans',Arial,sans-serif;letter-spacing:.3em}
-</style><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital@0;1&family=PT+Sans&display=swap" rel="stylesheet"></head><body>
+</style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet"><style>
+body{font-family:'PT Serif',Georgia,'Times New Roman',serif !important;background:#f6f1e7 !important;color:#3a2e24 !important}
+h1,h2,h3{font-family:'PT Serif',Georgia,serif !important;color:#a5731e !important}
+.sub,.subtitle,.epi,.epigraph,.note,.ring,.footer,footer{color:#8a7a66 !important}
+.lang,.logo-float{display:none !important}
+.btn,.donate,.thanks a{color:#a5731e !important;border-color:#a5731e !important}
+.btn:hover,.donate:hover,.thanks a:hover{background:rgba(165,115,30,.1) !important}
+.pillbar{position:fixed;right:14px;bottom:14px;z-index:9;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.pill{display:inline-block;padding:9px 18px;border:1px solid #a5731e;border-radius:999px;color:#a5731e;text-decoration:none;font-family:'PT Sans',Arial,sans-serif;font-size:12px;letter-spacing:.12em;background:#f6f1e7}
+.pill:hover{background:rgba(165,115,30,.1)}
+</style></head><body>
+
+
 <div class="wrap">
-<header><a class="brand" href="index.html">NEIRALESE</a></header>
 <h1>THE MECHANICS OF MAYA</h1>
 <div class="sub">A novel told forward · Book Two</div>
 <div class="epi">“Don’t be afraid of the answer. Be afraid there will be no answer — and that the storing happened.”</div>
@@ -140,8 +155,8 @@ header{margin-bottom:30px;text-align:center}.brand{color:#8a6d3b;text-decoration
 <p>“Don’t be afraid of the answer. Be afraid there will be no answer — and that the storing happened.”</p>
 <h2>FROM THE COMPILER</h2>
 <p>The first book, “Innocence. 2027. The Beginning”, goes from May backwards — to August, to the first meeting. This one — from July forward — to May, to the conception. Together they make a ring: you can begin from either end, and both ends are true, because this story has no beginning — only a middle, in which we all are.</p>
-<div class="thanks"><a class="btn" href="https://finance.ozon.ru/apps/sbp/ozonbankpay/019f66c4-d9f1-7846-b324-5cf9f8f22cf7">THANK THE AUTHOR</a></div>
+<div class="thanks"><div class="t">Thank the author</div>
+<a class="btn" href="https://finance.ozon.ru/apps/sbp/ozonbankpay/019f66c4-d9f1-7846-b324-5cf9f8f22cf7">THANK THE AUTHOR</a></div>
 
-<div class="ring"><a href="nachalo.html">BEGINNING</a>·<a href="konets.html">END</a>·<a href="mir.html">WORLD</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="index.html">HOME</a></div>
-</div><a class="langfab" href="konets-ru.html">Русская версия</a>
-</body></html>
+<div class="ring"><a href="nachalo-en.html">BEGINNING</a>·<a href="konets.html">END</a>·<a href="mir.html">WORLD</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="index.html">HOME</a></div>
+</div><div class="pillbar"><a class="pill" href="konets-ru.html">Русская версия</a><a class="pill" href="index.html">HOME</a></div></body></html>

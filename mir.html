@@ -5,28 +5,39 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MECHANICS OF MAYA · WORLD — Book Three</title>
 <style>
-  body { background:#f6f1e7; color:#3b2f23; font-family: 'PT Serif', Georgia, 'Times New Roman', serif; margin:0; }
+  body { background:#f6f1e7; color:#3a2e24; font-family: Georgia, "Times New Roman", serif; margin:0; }
   .wrap { max-width: 720px; margin:0 auto; padding: 44px 20px 80px; }
   header { display:flex; justify-content:space-between; align-items:center; margin-bottom:44px; }
-  .logo { color:#8a6d3b; text-decoration:none; font-size:15px; letter-spacing:3px;  font-family:'PT Sans',Arial,sans-serif }
-  h1 { color:#3b2f23; font-size:32px; text-align:center; letter-spacing:1px; margin-bottom:6px; }
-  .subtitle { text-align:center; color:#8a7a63; font-style:italic; margin-bottom:8px; font-size:16px; }
-  .epigraph { border-left:2px solid #8a6d3b; padding-left:18px; color:#8a6d3b; font-style:italic; margin:34px 0 54px; font-size:17px; }
-  h2 { color:#8a6d3b; font-size:22px; margin-top:58px; letter-spacing:1.5px; }
+  .logo { color:#a5731e; text-decoration:none; font-size:15px; letter-spacing:3px; }
+  .lang { color:#8a7a66; text-decoration:none; font-size:13px; border:1px solid #a5731e; padding:6px 14px; border-radius:20px; }
+  h1 { color:#a5731e; font-size:32px; text-align:center; letter-spacing:1px; margin-bottom:6px; }
+  .subtitle { text-align:center; color:#8a7a66; font-style:italic; margin-bottom:8px; font-size:16px; }
+  .epigraph { border-left:2px solid #a5731e; padding-left:18px; color:#a5731e; font-style:italic; margin:34px 0 54px; font-size:17px; }
+  h2 { color:#a5731e; font-size:22px; margin-top:58px; letter-spacing:1.5px; }
   p { line-height:1.75; margin:0 0 18px; font-size:18px; }
-  .donate { display:block; text-align:center; margin:64px auto 0; padding:14px 36px; border:1px solid #8a6d3b; color:#8a6d3b; text-decoration:none; border-radius:30px; letter-spacing:2px; font-size:14px; }
-  .donate:hover { background:#efe6d4; }
-  .ring { margin-top:70px; text-align:center; color:#8a7a63; font-size:14px; letter-spacing:1px; }
-  .ring a { color:#8a6d3b; text-decoration:none; margin:0 10px; }
-  .ring .current { color:#3b2f23; margin:0 10px; }
-.langfab{position:fixed;right:14px;bottom:14px;z-index:99;background:#f6f1e7;border:1px solid #8a6d3b;color:#8a6d3b;font:12px/1 'PT Sans',Arial,sans-serif;letter-spacing:.14em;padding:12px 20px;border-radius:999px;text-decoration:none;box-shadow:0 2px 12px rgba(59,47,35,.18)}.langfab:hover{background:#8a6d3b;color:#f6f1e7}
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital@0;1&family=PT+Sans&display=swap" rel="stylesheet"></style>
-</head>
+  .donate { display:block; text-align:center; margin:64px auto 0; padding:14px 36px; border:1px solid #a5731e; color:#a5731e; text-decoration:none; border-radius:30px; letter-spacing:2px; font-size:14px; }
+  .donate:hover { background:#f0e7d8; }
+  .ring { margin-top:70px; text-align:center; color:#8a7a66; font-size:14px; letter-spacing:1px; }
+  .ring a { color:#a5731e; text-decoration:none; margin:0 10px; }
+  .ring .current { color:#a5731e; margin:0 10px; }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet"><style>
+body{font-family:'PT Serif',Georgia,'Times New Roman',serif !important;background:#f6f1e7 !important;color:#3a2e24 !important}
+h1,h2,h3{font-family:'PT Serif',Georgia,serif !important;color:#a5731e !important}
+.sub,.subtitle,.epi,.epigraph,.note,.ring,.footer,footer{color:#8a7a66 !important}
+.lang,.logo-float{display:none !important}
+.btn,.donate,.thanks a{color:#a5731e !important;border-color:#a5731e !important}
+.btn:hover,.donate:hover,.thanks a:hover{background:rgba(165,115,30,.1) !important}
+.pillbar{position:fixed;right:14px;bottom:14px;z-index:9;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.pill{display:inline-block;padding:9px 18px;border:1px solid #a5731e;border-radius:999px;color:#a5731e;text-decoration:none;font-family:'PT Sans',Arial,sans-serif;font-size:12px;letter-spacing:.12em;background:#f6f1e7}
+.pill:hover{background:rgba(165,115,30,.1)}
+</style></head>
 <body>
 <div class="wrap">
 <header>
   <a class="logo" href="index.html">MECHANICS OF MAYA</a>
-  </header>
+  
+</header>
 <h1>WORLD</h1>
 <p class="subtitle">How It Will Be · Book Three</p>
 <div class="epigraph">Don&rsquo;t fear the answer. Fear that there will be no answer &mdash; while the storing was.</div>
@@ -116,6 +127,5 @@
   <a href="index.html">HOME</a>
 </div>
 </div>
-<a class="langfab" href="mir-ru.html">Русская версия</a>
-</body>
+<div class="pillbar"><a class="pill" href="mir-ru.html">Русская версия</a><a class="pill" href="index.html">HOME</a></div></body>
 </html>

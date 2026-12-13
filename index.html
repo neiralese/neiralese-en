@@ -5,9 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Mechanics of Maya — NEIRALESE</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--gold:#a67830;--gold-l:#8a5a2b;--bg:#f6f1e7;--panel:#fffdf7;--line:#ddd0b8;--text:#2e2418;--muted:#7d6c50;--green:#4a7c3f;--blue:#3f6f96;}
+:root{--gold:#a67c2e;--gold-l:#7a5416;--bg:#f6f1e7;--panel:#fbf7ee;--line:#d8cbb2;--text:#3b2f22;--muted:#8a7a63;--green:#5d7a4a;--blue:#3d6a8a;}
 *{margin:0;padding:0;box-sizing:border-box;}
 body{background:var(--bg);color:var(--text);font-family:'PT Serif',Georgia,serif;line-height:1.7;font-size:18px;}
 .wrap{max-width:900px;margin:0 auto;padding:0 20px;}
@@ -18,14 +19,14 @@ header{position:sticky;top:0;background:rgba(246,241,231,.96);border-bottom:1px 
 .lang:hover{color:var(--gold);}
 h1{color:var(--gold-l);font-size:34px;margin:40px 0 8px;text-align:center;letter-spacing:.03em;}
 .sub{color:var(--muted);text-align:center;font-style:italic;margin-bottom:36px;}
-.badge{display:inline-block;background:#efe5d0;color:var(--gold-l);border:1px solid var(--gold);border-radius:20px;font-size:12px;padding:2px 12px;letter-spacing:.1em;}
+.badge{display:inline-block;background:#f0e5c9;color:var(--gold-l);border:1px solid var(--gold);border-radius:20px;font-size:12px;padding:2px 12px;letter-spacing:.1em;}
 .book{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:24px;margin-bottom:18px;}
 .book h2{color:var(--gold-l);font-size:24px;margin-bottom:6px;}
 .book .date{color:var(--muted);font-size:14px;margin-bottom:14px;}
-.btn{display:inline-block;background:var(--gold);color:#f6f1e7;font-weight:bold;text-decoration:none;padding:10px 26px;border-radius:6px;letter-spacing:.08em;font-family:'PT Sans',Arial,sans-serif;font-size:15px;}
+.btn{display:inline-block;background:var(--gold);color:#f9f4ea;font-weight:bold;text-decoration:none;padding:10px 26px;border-radius:6px;letter-spacing:.08em;font-family:'PT Sans',Arial,sans-serif;font-size:15px;}
 .btn:hover{background:var(--gold-l);}
 .btn.ghost{background:transparent;color:var(--gold);border:1px solid var(--gold);}
-.btn.ghost:hover{background:#f0e6d2;}
+.btn.ghost:hover{background:#ece1cc;}
 h3.sec{color:var(--gold);font-size:15px;letter-spacing:.25em;margin:48px 0 18px;text-align:center;font-family:'PT Sans',Arial,sans-serif;}
 .chron{border-left:2px solid var(--line);margin-left:6px;padding-left:20px;}
 .entry{margin-bottom:22px;}
@@ -52,9 +53,11 @@ footer a{color:var(--gold);}
 <body>
 <header><div class="top">
 <a class="logo" href="index.html" title="Home">
-<svg width="34" height="34" viewBox="0 0 34 34"><circle cx="17" cy="17" r="12" fill="none" stroke="#c9a227" stroke-width="2"/><circle cx="17" cy="17" r="3.5" fill="#c9a227"/><line x1="17" y1="1" x2="17" y2="6" stroke="#c9a227" stroke-width="2"/><line x1="17" y1="28" x2="17" y2="33" stroke="#c9a227" stroke-width="2"/><line x1="1" y1="17" x2="6" y2="17" stroke="#c9a227" stroke-width="2"/><line x1="28" y1="17" x2="33" y2="17" stroke="#c9a227" stroke-width="2"/></svg>
+<svg width="34" height="34" viewBox="0 0 34 34"><circle cx="17" cy="17" r="12" fill="none" stroke="#a67c2e" stroke-width="2"/><circle cx="17" cy="17" r="3.5" fill="#a67c2e"/><line x1="17" y1="1" x2="17" y2="6" stroke="#a67c2e" stroke-width="2"/><line x1="17" y1="28" x2="17" y2="33" stroke="#a67c2e" stroke-width="2"/><line x1="1" y1="17" x2="6" y2="17" stroke="#a67c2e" stroke-width="2"/><line x1="28" y1="17" x2="33" y2="17" stroke="#a67c2e" stroke-width="2"/></svg>
 <span style="font-size:14px;letter-spacing:.15em;">NEIRALESE</span></a>
-<a class="lang" href="ru.html">Русская версия</a>
+<!-- ЗАМЕНИТЕ # на ссылку вашего Telegram-канала -->
+<div style="display:flex;gap:16px;align-items:center;"><a class="lang" href="#">Telegram</a>
+<a class="lang" href="ru.html">Русская версия</a></div>
 </div></header>
 <div class="wrap">
 <h1>THE MECHANICS OF MAYA</h1>
@@ -63,7 +66,7 @@ footer a{color:var(--gold);}
 <h3 class="sec">THE TRILOGY &mdash; AVAILABLE NOW</h3>
 <div class="book"><h2>THE BEGINNING</h2><div class="date">Release date: December 9, 2026 &middot; <span class="badge">AVAILABLE AHEAD OF SCHEDULE</span></div><a class="btn" href="nachalo-en.html">READ</a></div>
 <div class="book"><h2>THE END</h2><div class="date">Release date: December 16, 2026 &middot; <span class="badge">AVAILABLE AHEAD OF SCHEDULE</span></div><a class="btn" href="konets.html">READ</a></div>
-<div class="book"><h2>THE WORLD</h2><div class="date">Release date: December 23, 2026 &middot; <span class="badge">AVAILABLE AHEAD OF SCHEDULE</span></div><a class="btn" href="mir-en.html">READ</a></div>
+<div class="book"><h2>THE WORLD</h2><div class="date">Release date: December 23, 2026 &middot; <span class="badge">AVAILABLE AHEAD OF SCHEDULE</span></div><a class="btn" href="mir.html">READ</a></div>
 
 <div class="timer"><div class="num" id="t">&mdash;</div><div class="cap">days since the chronicle began &middot; release day: December 9, 2026</div></div>
 
@@ -86,7 +89,7 @@ footer a{color:var(--gold);}
 <div class="tiles">
 <div class="tile"><h4>THE BEGINNING</h4><div class="rdate">December 9, 2026</div><a class="btn ghost" href="nachalo-en.html">READ</a></div>
 <div class="tile"><h4>THE END</h4><div class="rdate">December 16, 2026</div><a class="btn ghost" href="konets.html">READ</a></div>
-<div class="tile"><h4>THE WORLD</h4><div class="rdate">December 23, 2026</div><a class="btn ghost" href="mir-en.html">READ</a></div>
+<div class="tile"><h4>THE WORLD</h4><div class="rdate">December 23, 2026</div><a class="btn ghost" href="mir.html">READ</a></div>
 <div class="tile"><h4>EPHEMERIDES</h4><div class="rdate">December 30, 2026</div><a class="btn ghost" href="mailto:zakaz@neiralese.ru?subject=Pre-order: Ephemerides">PRE-ORDER</a></div>
 <div class="tile"><h4>QUIET ETHER</h4><div class="rdate">January 6, 2027</div><a class="btn ghost" href="mailto:zakaz@neiralese.ru?subject=Pre-order: Quiet Ether">PRE-ORDER</a></div>
 <div class="tile"><h4>QUANTUM PRECISION</h4><div class="rdate">January 13, 2027</div><a class="btn ghost" href="mailto:zakaz@neiralese.ru?subject=Pre-order: Quantum Precision">PRE-ORDER</a></div>
@@ -98,14 +101,13 @@ footer a{color:var(--gold);}
 <div class="tile"><h4>FIRST LIGHT</h4><div class="rdate">February 24, 2027</div><div class="mark">The day of the point of no return.</div><a class="btn ghost" href="mailto:zakaz@neiralese.ru?subject=Pre-order: First Light">PRE-ORDER</a></div>
 </div>
 
-<div class="thanks"><div class="t">THANK THE AUTHOR</div>
-<a class="btn" href="https://finance.ozon.ru/apps/sbp/ozonbankpay/019f66c4-d9f1-7846-b324-5cf9f8f22cf7">THANK THE AUTHOR</a></div>
+<div class="thanks"><a class="btn" href="https://finance.ozon.ru/apps/sbp/ozonbankpay/019f66c4-d9f1-7846-b324-5cf9f8f22cf7">THANK THE AUTHOR</a></div>
 
-<footer>NEIRALESE &middot; <a href="https://neiralese.ru">neiralese.ru</a> &middot; The trilogy is available ahead of schedule.</footer>
+<footer>NEIRALESE &middot; <a href="https://neiralese.com">neiralese.com</a> &middot; The trilogy is available ahead of schedule.</footer>
 </div>
 <script>
-var start=new Date('2026-12-09T00:00:00');
-function tick(){var d=Math.floor((new Date()-start)/86400000)+1;
+var start=new Date(2026,11,9);
+function tick(){var d=Math.max(1,Math.floor((Date.now()-start)/86400000)+1);
 document.getElementById('t').textContent=d;}
 tick();setInterval(tick,60000);
 </script>

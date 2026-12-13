@@ -4,34 +4,33 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>МЕХАНИКА МАЙЯ — NEIRALESE</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
->
-:root{--gold:#a3762e;--gold-l:#8a5f24;--bg:#f6f1e7;--panel:#f0e8d7;--line:#d8c9a8;--text:#3d2b1f;--muted:#8a7a63;--green:#5e7d4f;--blue:#5b7a8c;}
+@import url('https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400&family=PT+Sans:wght@400;700&display=swap');
+:root{--gold:#a3762e;--gold-l:#8a5a1e;--bg:#f6f1e7;--panel:#efe8d9;--line:#d8c8a6;--text:#3d2b1f;--muted:#8a7a5f;--green:#4a7c3f;--blue:#3d6a8a;}
 *{margin:0;padding:0;box-sizing:border-box;}
 body{background:var(--bg);color:var(--text);font-family:'PT Serif',Georgia,'Times New Roman',serif;line-height:1.7;font-size:18px;}
 .wrap{max-width:900px;margin:0 auto;padding:0 20px;}
 header{position:sticky;top:0;background:rgba(246,241,231,.95);border-bottom:1px solid var(--line);z-index:10;}
 .top{display:flex;align-items:center;justify-content:space-between;padding:12px 20px;max-width:900px;margin:0 auto;}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--gold);}
-.lang{color:var(--muted);text-decoration:none;font-size:14px;letter-spacing:.05em;}
-.lang:hover{color:var(--gold);}
+.logo svg{opacity:.55;}
+.logo:hover svg{opacity:1;}
+.lang{color:var(--muted);text-decoration:none;font-size:14px;letter-spacing:.05em;opacity:.6;font-family:'PT Sans',Arial,sans-serif;}
+.lang:hover{color:var(--gold);opacity:1;}
 h1{color:var(--gold-l);font-size:34px;margin:40px 0 8px;text-align:center;letter-spacing:.03em;}
 .sub{color:var(--muted);text-align:center;font-style:italic;margin-bottom:36px;}
-.badge{display:inline-block;background:#efe3c8;color:var(--gold-l);border:1px solid var(--gold);border-radius:20px;font-size:12px;padding:2px 12px;letter-spacing:.1em;}
+.badge{display:inline-block;background:rgba(163,118,46,.12);color:var(--gold-l);border:1px solid var(--gold);border-radius:20px;font-size:12px;padding:2px 12px;letter-spacing:.1em;font-family:'PT Sans',Arial,sans-serif;}
 .book{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:24px;margin-bottom:18px;}
 .book h2{color:var(--gold-l);font-size:24px;margin-bottom:6px;}
-.book .date{color:var(--muted);font-size:14px;margin-bottom:14px;}
-.btn{display:inline-block;background:var(--gold);color:#fbf6ec;font-weight:bold;text-decoration:none;padding:10px 26px;border-radius:6px;letter-spacing:.08em;font-family:'PT Sans',Arial,sans-serif;font-size:15px;}
+.book .date{color:var(--muted);font-size:14px;margin-bottom:14px;font-family:'PT Sans',Arial,sans-serif;}
+.btn{display:inline-block;background:var(--gold);color:#fff;font-weight:bold;text-decoration:none;padding:10px 26px;border-radius:6px;letter-spacing:.08em;font-family:'PT Sans',Arial,sans-serif;font-size:15px;}
 .btn:hover{background:var(--gold-l);}
-.btn.ghost{background:transparent;color:var(--gold);border:1px solid var(--gold);}
-.btn.ghost:hover{background:#e9dfc9;}
+.btn.ghost{background:transparent;color:var(--gold-l);border:1px solid var(--gold);}
+.btn.ghost:hover{background:rgba(163,118,46,.1);}
 h3.sec{color:var(--gold);font-size:15px;letter-spacing:.25em;margin:48px 0 18px;text-align:center;font-family:'PT Sans',Arial,sans-serif;}
 .chron{border-left:2px solid var(--line);margin-left:6px;padding-left:20px;}
 .entry{margin-bottom:22px;}
-.entry .cdate{color:var(--gold);font-size:13px;letter-spacing:.08em;font-family:'PT Sans',Arial,sans-serif;}
+.entry .cdate{color:var(--gold-l);font-size:13px;letter-spacing:.08em;font-family:'PT Sans',Arial,sans-serif;}
 .entry p{margin:4px 0;}
 .entry .src{font-size:13px;}
 .entry .src a{color:var(--blue);}
@@ -39,32 +38,24 @@ h3.sec{color:var(--gold);font-size:15px;letter-spacing:.25em;margin:48px 0 18px;
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;}
 .tile{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px;}
 .tile h4{color:var(--gold-l);font-size:18px;margin-bottom:4px;}
-.tile .rdate{color:var(--muted);font-size:13px;margin-bottom:12px;}
-.tile .mark{color:var(--gold);font-size:12px;font-style:italic;}
+.tile .rdate{color:var(--muted);font-size:13px;margin-bottom:12px;font-family:'PT Sans',Arial,sans-serif;}
+.tile .mark{color:var(--gold-l);font-size:12px;font-style:italic;}
 .timer{text-align:center;margin:40px 0;}
 .timer .num{color:var(--gold-l);font-size:42px;font-family:'PT Sans',Arial,sans-serif;letter-spacing:.05em;}
-.timer .cap{color:var(--muted);font-size:14px;}
+.timer .cap{color:var(--muted);font-size:14px;font-family:'PT Sans',Arial,sans-serif;}
 .thanks{text-align:center;background:var(--panel);border:1px solid var(--gold);border-radius:12px;padding:36px 20px;margin:50px 0;}
-.thanks .t{color:var(--gold-l);font-size:22px;margin-bottom:20px;letter-spacing:.05em;}
-footer{border-top:1px solid var(--line);margin-top:60px;padding:26px 20px;text-align:center;color:var(--muted);font-size:14px;}
+footer{border-top:1px solid var(--line);margin-top:60px;padding:26px 20px;text-align:center;color:var(--muted);font-size:14px;font-family:'PT Sans',Arial,sans-serif;}
 footer a{color:var(--gold);}
 @media(max-width:600px){body{font-size:17px;}h1{font-size:26px;}}
-
-
-/* --- единая шапка: штурвал слева, язык справа --- */
-.wrap{padding-top:76px}
-.logo{position:fixed;top:14px;left:14px;z-index:9;opacity:.6;transition:opacity .2s;color:inherit;display:inline;gap:0;font-size:0}
-.logo:hover{opacity:1}
-.lang{position:fixed;top:20px;right:14px;z-index:9;border:none;padding:0;background:none;opacity:.6;transition:opacity .2s;font-family:'PT Sans',Arial,sans-serif;font-size:12px;letter-spacing:.08em}
-.lang:hover{opacity:1}
-.lang a{color:#8a7a63;text-decoration:none}
-.lang a:hover{color:#a3762e}
-body{font-family:'PT Serif',Georgia,'Times New Roman',serif}
 </style>
 </head>
 <body>
-<a class="logo" href="ru.html" title="На главную"><svg width="30" height="30" viewBox="0 0 40 40"><circle cx="20" cy="20" r="14" fill="none" stroke="#a3762e" stroke-width="2.5"/><circle cx="20" cy="20" r="5.5" fill="#a3762e"/></svg></a>
-<div class="lang"><a href="index.html">English version</a></div>
+<header><div class="top">
+<a class="logo" href="ru.html" title="На главную">
+<svg width="34" height="34" viewBox="0 0 34 34"><circle cx="17" cy="17" r="12" fill="none" stroke="#a3762e" stroke-width="2"/><circle cx="17" cy="17" r="3.5" fill="#a3762e"/><line x1="17" y1="1" x2="17" y2="6" stroke="#a3762e" stroke-width="2"/><line x1="17" y1="28" x2="17" y2="33" stroke="#a3762e" stroke-width="2"/><line x1="1" y1="17" x2="6" y2="17" stroke="#a3762e" stroke-width="2"/><line x1="28" y1="17" x2="33" y2="17" stroke="#a3762e" stroke-width="2"/></svg>
+<span style="font-size:14px;letter-spacing:.15em;">NEIRALESE</span></a>
+<a class="lang" href="index.html">English version</a>
+</div></header>
 <div class="wrap">
 <h1>МЕХАНИКА МАЙЯ</h1>
 <div class="sub">Летопись, написанная за девять месяцев до того, как она случилась. Прочитайте, пока чтение не закончилось.</div>
@@ -114,9 +105,8 @@ body{font-family:'PT Serif',Georgia,'Times New Roman',serif}
 <script>
 var start=new Date('2026-12-09T00:00:00');
 function tick(){var d=Math.floor((new Date()-start)/86400000)+1;
-document.getElementById('t').textContent=Math.max(1,d);}
+document.getElementById('t').textContent=d;}
 tick();setInterval(tick,60000);
 </script>
-
 </body>
 </html>

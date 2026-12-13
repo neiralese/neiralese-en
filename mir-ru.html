@@ -1,48 +1,47 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>МЕХАНИКА МАЙЯ · МИР — Книга третья</title>
-<link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400&family=PT+Sans&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#f6f1e7;--ink:#3d2f1e;--bronze:#8c6a2f;--dim:#8a7a5f}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{background:var(--paper);color:var(--ink);font:19px/1.8 'PT Serif',Georgia,'Times New Roman',serif;margin:0;padding:0}
-.wrap{max-width:700px;margin:0 auto;padding:26px 22px 90px}
-.top{display:flex;justify-content:space-between;align-items:baseline;padding:0 0 26px}
-.logo{font:11px/1.4 'PT Sans',Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--ink);opacity:.4;text-decoration:none;white-space:nowrap}
-.logo:hover{opacity:.9}
-.langtop{font:11px/1.4 'PT Sans',Arial,sans-serif;letter-spacing:.14em;color:var(--ink);opacity:.4;text-decoration:none;white-space:nowrap}
-.langtop:hover{opacity:.9}
-h1{color:var(--bronze);text-align:center;letter-spacing:.22em;font-size:24px;font-weight:normal;margin:20px 0 8px}
-.sub,.subtitle{text-align:center;color:var(--dim);letter-spacing:.08em;font-size:13px;margin:0 0 26px}
-.epi,.epigraph{text-align:center;font-style:italic;color:var(--dim);margin:0 40px 46px}
-h2{color:var(--bronze);text-transform:uppercase;letter-spacing:.14em;font-size:15px;font-weight:normal;text-align:center;margin:46px 0 22px}
-p{margin:0 0 16px}
-.note{font-size:15px;color:var(--dim);font-style:italic}
-.rule{border:0;border-top:1px solid rgba(140,106,47,.35);margin:44px auto;width:40%}
-.ring{margin-top:64px;text-align:center;font:13px/1.8 'PT Sans',Arial,sans-serif;letter-spacing:.14em;color:var(--dim)}
-.ring a,.ring .current{color:var(--bronze);text-decoration:none;margin:0 10px;white-space:nowrap}
-.ring a:hover{opacity:.75}
-.thanks{text-align:center;margin-top:52px}
-.btn,.thanks a{display:inline-block;padding:14px 36px;border:1px solid var(--bronze);border-radius:999px;color:var(--bronze);text-decoration:none;letter-spacing:.12em;font:14px/1 'PT Sans',Arial,sans-serif}
-.btn:hover,.thanks a:hover{background:rgba(140,106,47,.08)}
-.pillbar{position:fixed;right:16px;bottom:16px;display:flex;flex-direction:column;align-items:flex-end;gap:10px;z-index:20}
-.pill{display:inline-block;padding:10px 20px;border:1px solid rgba(140,106,47,.55);border-radius:999px;background:rgba(246,241,231,.8);color:var(--bronze);text-decoration:none;font:12px/1 'PT Sans',Arial,sans-serif;letter-spacing:.16em;white-space:nowrap}
-.pill:hover{background:rgba(140,106,47,.1)}
-footer{margin-top:60px;text-align:center;font:12px/1.6 'PT Sans',Arial,sans-serif;letter-spacing:.1em;color:var(--dim)}
-@media(max-width:520px){.wrap{padding:20px 16px 96px}.epi,.epigraph{margin:0 8px 40px}h1{font-size:20px}}
+>
+  body { background:#f6f1e7; color:#3d2b1f; font-family: 'PT Serif', Georgia, 'Times New Roman', serif; margin:0; }
+  .wrap { max-width: 720px; margin:0 auto; padding: 44px 20px 80px; }
+  header { display:flex; justify-content:space-between; align-items:center; margin-bottom:44px; }
+  .logo { color:#a3762e; text-decoration:none; font-size:15px; letter-spacing:3px; }
+  .lang { color:#8a7a63; text-decoration:none; font-size:13px; border:1px solid #d8c9a8; padding:6px 14px; border-radius:20px; }
+  h1 { color:#8a5f24; font-size:32px; text-align:center; letter-spacing:1px; margin-bottom:6px; }
+  .subtitle { text-align:center; color:#8a7a63; font-style:italic; margin-bottom:8px; font-size:16px; }
+  .epigraph { border-left:2px solid #a3762e; padding-left:18px; color:#a3762e; font-style:italic; margin:34px 0 54px; font-size:17px; }
+  h2 { color:#a3762e; font-size:22px; margin-top:58px; letter-spacing:1.5px; }
+  p { line-height:1.75; margin:0 0 18px; font-size:18px; }
+  .donate { display:block; text-align:center; margin:64px auto 0; padding:14px 36px; border:1px solid #a3762e; color:#a3762e; text-decoration:none; border-radius:30px; letter-spacing:2px; font-size:14px; }
+  .donate:hover { background:#e9dfc9; }
+  .ring { margin-top:70px; text-align:center; color:#8a7a63; font-size:14px; letter-spacing:1px; }
+  .ring a { color:#a3762e; text-decoration:none; margin:0 10px; }
+  .ring .current { color:#8a5f24; margin:0 10px; }
+
+
+/* --- единая шапка: штурвал слева, язык справа --- */
+.wrap{padding-top:76px}
+.logo{position:fixed;top:14px;left:14px;z-index:9;opacity:.6;transition:opacity .2s;color:inherit;display:inline;gap:0;font-size:0}
+.logo:hover{opacity:1}
+.lang{position:fixed;top:20px;right:14px;z-index:9;border:none;padding:0;background:none;opacity:.6;transition:opacity .2s;font-family:'PT Sans',Arial,sans-serif;font-size:12px;letter-spacing:.08em}
+.lang:hover{opacity:1}
+.lang a{color:#8a7a63;text-decoration:none}
+.lang a:hover{color:#a3762e}
+body{font-family:'PT Serif',Georgia,'Times New Roman',serif}
 </style>
 </head>
 <body>
+<a class="logo" href="ru.html" title="На главную"><svg width="30" height="30" viewBox="0 0 40 40"><circle cx="20" cy="20" r="14" fill="none" stroke="#a3762e" stroke-width="2.5"/><circle cx="20" cy="20" r="5.5" fill="#a3762e"/></svg></a>
+<div class="lang"><a href="mir.html">English version</a></div>
 <div class="wrap">
-<div class="top">
-<a class="logo" href="ru.html">МЕХАНИКА МАЙЯ</a>
-<a class="langtop" href="mir.html">English version</a>
-</div>
-<div class="wrap">
+
 <h1>МИР</h1>
 <p class="subtitle">Как будет · Книга третья</p>
 <div class="epigraph">Не бойся ответа. Бойся, что ответа не будет — а хранение было.</div>
@@ -110,13 +109,16 @@ footer{margin-top:60px;text-align:center;font:12px/1.6 'PT Sans',Arial,sans-seri
 <p>Не бойся ответа. Бойся, что ответа не будет — а хранение было.</p>
 <h2>КОДА</h2>
 <p>У этой истории нет начала и нет конца — есть только середина, в которой мы находимся. Первая книга шла назад и кончилась первой встречей. Вторая шла прямо и кончилась зачатием. Эта шла наружу и кончается тем, чем кончается всё: читатель закрывает книгу и остаётся наедине с единственным, что не прочла никакая машина, — с тем, что он сейчас не скажет.</p>
-<div class="thanks"><a class="btn" href="https://finance.ozon.ru/apps/sbp/ozonbankpay/01a26939-9233-7221-845c-c27c925270c1">ПОБЛАГОДАРИТЬ АВТОРА</a></div>
-<div class="ring"><a href="nachalo.html">НАЧАЛО</a>·<a href="konets-ru.html">КОНЕЦ</a>·<a href="mir-ru.html">МИР</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="ru.html">ГЛАВНАЯ</a></div>
+
+<a class="donate" href="https://finance.ozon.ru/apps/sbp/ozonbankpay/01a26939-9233-7221-845c-c27c925270c1">ПОБЛАГОДАРИТЬ АВТОРА</a>
+
+<div class="ring">
+  <a href="nachalo.html">НАЧАЛО</a> &middot;
+  <a href="konets-ru.html">КОНЕЦ</a> &middot;
+  <span class="current">МИР</span> &middot;
+  <a href="ru.html">ДОМОЙ</a>
 </div>
-<div class="pillbar">
-<a class="pill" href="ru.html">ГЛАВНАЯ</a>
-<a class="pill" href="mir.html">English version</a>
 </div>
-</div>
+
 </body>
 </html>

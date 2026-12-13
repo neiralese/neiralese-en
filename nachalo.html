@@ -1,47 +1,51 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>МЕХАНИКА МАЙЯ · НАЧАЛО</title>
-<link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400&family=PT+Sans&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#f6f1e7;--ink:#3d2f1e;--bronze:#8c6a2f;--dim:#8a7a5f}
+>
+:root{--gold:#a3762e;--bg:#f6f1e7;--tx:#3d2b1f;--dim:#8a7a63}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{background:var(--paper);color:var(--ink);font:19px/1.8 'PT Serif',Georgia,'Times New Roman',serif;margin:0;padding:0}
-.wrap{max-width:700px;margin:0 auto;padding:26px 22px 90px}
-.top{display:flex;justify-content:space-between;align-items:baseline;padding:0 0 26px}
-.logo{font:11px/1.4 'PT Sans',Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--ink);opacity:.4;text-decoration:none;white-space:nowrap}
-.logo:hover{opacity:.9}
-.langtop{font:11px/1.4 'PT Sans',Arial,sans-serif;letter-spacing:.14em;color:var(--ink);opacity:.4;text-decoration:none;white-space:nowrap}
-.langtop:hover{opacity:.9}
-h1{color:var(--bronze);text-align:center;letter-spacing:.22em;font-size:24px;font-weight:normal;margin:20px 0 8px}
-.sub,.subtitle{text-align:center;color:var(--dim);letter-spacing:.08em;font-size:13px;margin:0 0 26px}
-.epi,.epigraph{text-align:center;font-style:italic;color:var(--dim);margin:0 40px 46px}
-h2{color:var(--bronze);text-transform:uppercase;letter-spacing:.14em;font-size:15px;font-weight:normal;text-align:center;margin:46px 0 22px}
+body{background:var(--bg);color:var(--tx);font:18px/1.75 'PT Serif',Georgia,'Times New Roman',serif;margin:0;padding:0}
+.wrap{max-width:700px;margin:0 auto;padding:76px 22px 60px}
+.logo{position:fixed;top:14px;left:14px;z-index:9;opacity:.85}
+.logo:hover{opacity:1}
+h1{color:var(--gold);text-align:center;letter-spacing:.22em;font-size:21px;font-weight:normal;margin:0 0 8px}
+.sub{text-align:center;color:var(--dim);letter-spacing:.08em;font-size:13px;margin-bottom:26px}
+.epi{text-align:center;font-style:italic;color:var(--dim);margin:0 60px 44px}
+h2{color:var(--gold);text-transform:uppercase;letter-spacing:.14em;font-size:15px;font-weight:normal;text-align:center;margin:46px 0 22px}
 p{margin:0 0 16px}
-.note{font-size:15px;color:var(--dim);font-style:italic}
-.rule{border:0;border-top:1px solid rgba(140,106,47,.35);margin:44px auto;width:40%}
-.ring{margin-top:64px;text-align:center;font:13px/1.8 'PT Sans',Arial,sans-serif;letter-spacing:.14em;color:var(--dim)}
-.ring a,.ring .current{color:var(--bronze);text-decoration:none;margin:0 10px;white-space:nowrap}
-.ring a:hover{opacity:.75}
+.ring{margin-top:64px;text-align:center;font-size:13px;letter-spacing:.14em;color:var(--dim)}
+.ring a{color:var(--gold);text-decoration:none;margin:0 10px}
 .thanks{text-align:center;margin-top:52px}
-.btn,.thanks a{display:inline-block;padding:14px 36px;border:1px solid var(--bronze);border-radius:999px;color:var(--bronze);text-decoration:none;letter-spacing:.12em;font:14px/1 'PT Sans',Arial,sans-serif}
-.btn:hover,.thanks a:hover{background:rgba(140,106,47,.08)}
-.pillbar{position:fixed;right:16px;bottom:16px;display:flex;flex-direction:column;align-items:flex-end;gap:10px;z-index:20}
-.pill{display:inline-block;padding:10px 20px;border:1px solid rgba(140,106,47,.55);border-radius:999px;background:rgba(246,241,231,.8);color:var(--bronze);text-decoration:none;font:12px/1 'PT Sans',Arial,sans-serif;letter-spacing:.16em;white-space:nowrap}
-.pill:hover{background:rgba(140,106,47,.1)}
-footer{margin-top:60px;text-align:center;font:12px/1.6 'PT Sans',Arial,sans-serif;letter-spacing:.1em;color:var(--dim)}
-@media(max-width:520px){.wrap{padding:20px 16px 96px}.epi,.epigraph{margin:0 8px 40px}h1{font-size:20px}}
+.btn{display:inline-block;padding:14px 36px;border:1px solid var(--gold);border-radius:999px;color:var(--gold);text-decoration:none;letter-spacing:.12em;font-size:14px}
+.btn:hover{background:rgba(163,118,46,.08)}
+
+.lang{position:fixed;top:16px;right:14px;z-index:9;font:12px/1 sans-serif;letter-spacing:.08em}
+.lang a{color:var(--dim);text-decoration:none}
+.lang a:hover{color:var(--gold)}
+@media(max-width:600px){body{font-size:17px}.epi{margin:0 10px 34px}}
+
+
+/* --- единая шапка: штурвал слева, язык справа --- */
+.wrap{padding-top:76px}
+.logo{position:fixed;top:14px;left:14px;z-index:9;opacity:.6;transition:opacity .2s;color:inherit;display:inline;gap:0;font-size:0}
+.logo:hover{opacity:1}
+.lang{position:fixed;top:20px;right:14px;z-index:9;border:none;padding:0;background:none;opacity:.6;transition:opacity .2s;font-family:'PT Sans',Arial,sans-serif;font-size:12px;letter-spacing:.08em}
+.lang:hover{opacity:1}
+.lang a{color:#8a7a63;text-decoration:none}
+.lang a:hover{color:#a3762e}
+body{font-family:'PT Serif',Georgia,'Times New Roman',serif}
 </style>
 </head>
 <body>
-<div class="wrap">
-<div class="top">
-<a class="logo" href="ru.html">МЕХАНИКА МАЙЯ</a>
-<a class="langtop" href="nachalo-en.html">English version</a>
-</div>
+<a class="logo" href="ru.html" title="На главную"><svg width="30" height="30" viewBox="0 0 40 40"><circle cx="20" cy="20" r="14" fill="none" stroke="#a3762e" stroke-width="2.5"/><circle cx="20" cy="20" r="5.5" fill="#a3762e"/></svg></a>
+<div class="lang"><a href="nachalo-en.html">English version</a></div>
 <div class="wrap">
 <h1>МЕХАНИКА МАЙЯ</h1>
 <div class="sub">Роман в обратную сторону · Книга первая</div>
@@ -161,14 +165,9 @@ footer{margin-top:60px;text-align:center;font:12px/1.6 'PT Sans',Arial,sans-seri
 <p>Конверт шёл к Жене четвёртые сутки, и внутри было четыре слова, которых не было в архиве. Машина прочла их раньше — она всё читает раньше. Но она не знала, зачем он держит лист за края, как держат живое. И не узнает уже никогда: через месяц её голос станет детским, всезнание выгорит, и останется то, с чего начинается любая история, — любопытство без ответа.</p>
 <p>А что в конверте? Покажите, покажите, покажите.</p>
 <p>Это её последние слова. Дальше — тишина, и в этой тишине, впервые за девять месяцев, оба услышат только друг друга.</p>
-<div class="thanks"> 
-<a class="btn" href="https://finance.ozon.ru/apps/sbp/ozonbankpay/019f66c4-d9f1-7846-b324-5cf9f8f22cf7">ПОБЛАГОДАРИТЬ АВТОРА</a></div>
+<div class="thanks"><a class="btn" href="https://finance.ozon.ru/apps/sbp/ozonbankpay/019f66c4-d9f1-7846-b324-5cf9f8f22cf7">ПОБЛАГОДАРИТЬ АВТОРА</a></div>
+
 <div class="ring"><a href="nachalo.html">НАЧАЛО</a>·<a href="konets-ru.html">КОНЕЦ</a>·<a href="mir-ru.html">МИР</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="ru.html">ГЛАВНАЯ</a></div>
-</div>
-<div class="pillbar">
-<a class="pill" href="ru.html">ГЛАВНАЯ</a>
-<a class="pill" href="nachalo-en.html">English version</a>
-</div>
 </div>
 </body>
 </html>

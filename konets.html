@@ -1,39 +1,47 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>THE MECHANICS OF MAYA · THE END</title><style>
-:root{--gold:#a5731e;--bg:#f6f1e7;--tx:#3a2e24;--dim:#8a7a66}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>THE MECHANICS OF MAYA · THE END</title>
+<link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400&family=PT+Sans&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f6f1e7;--ink:#3d2f1e;--bronze:#8c6a2f;--dim:#8a7a5f}
 *{box-sizing:border-box}
-body{background:var(--bg);color:var(--tx);font:18px/1.75 Georgia,'Times New Roman',serif;margin:0;padding:0}
-.wrap{max-width:700px;margin:0 auto;padding:76px 22px 60px}
-.logo{position:fixed;top:14px;left:14px;z-index:9;opacity:.85}
-.logo:hover{opacity:1}
-.lang{position:fixed;top:16px;right:14px;z-index:9;font:12px/1 sans-serif;letter-spacing:.08em}
-.lang a{color:var(--dim);text-decoration:none}
-.lang a:hover{color:var(--gold)}
-h1{color:var(--gold);text-align:center;letter-spacing:.22em;font-size:21px;font-weight:normal;margin:0 0 8px}
-.sub{text-align:center;color:var(--dim);letter-spacing:.08em;font-size:13px;margin-bottom:26px}
-.epi{text-align:center;font-style:italic;color:var(--dim);margin:0 60px 44px}
-h2{color:var(--gold);text-transform:uppercase;letter-spacing:.14em;font-size:15px;font-weight:normal;text-align:center;margin:46px 0 22px}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:19px/1.8 'PT Serif',Georgia,'Times New Roman',serif;margin:0;padding:0}
+.wrap{max-width:700px;margin:0 auto;padding:26px 22px 90px}
+.top{display:flex;justify-content:space-between;align-items:baseline;padding:0 0 26px}
+.logo{font:11px/1.4 'PT Sans',Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--ink);opacity:.4;text-decoration:none;white-space:nowrap}
+.logo:hover{opacity:.9}
+.langtop{font:11px/1.4 'PT Sans',Arial,sans-serif;letter-spacing:.14em;color:var(--ink);opacity:.4;text-decoration:none;white-space:nowrap}
+.langtop:hover{opacity:.9}
+h1{color:var(--bronze);text-align:center;letter-spacing:.22em;font-size:24px;font-weight:normal;margin:20px 0 8px}
+.sub,.subtitle{text-align:center;color:var(--dim);letter-spacing:.08em;font-size:13px;margin:0 0 26px}
+.epi,.epigraph{text-align:center;font-style:italic;color:var(--dim);margin:0 40px 46px}
+h2{color:var(--bronze);text-transform:uppercase;letter-spacing:.14em;font-size:15px;font-weight:normal;text-align:center;margin:46px 0 22px}
 p{margin:0 0 16px}
-.ring{margin-top:64px;text-align:center;font-size:13px;letter-spacing:.14em;color:var(--dim)}
-.ring a{color:var(--gold);text-decoration:none;margin:0 10px}
-
+.note{font-size:15px;color:var(--dim);font-style:italic}
+.rule{border:0;border-top:1px solid rgba(140,106,47,.35);margin:44px auto;width:40%}
+.ring{margin-top:64px;text-align:center;font:13px/1.8 'PT Sans',Arial,sans-serif;letter-spacing:.14em;color:var(--dim)}
+.ring a,.ring .current{color:var(--bronze);text-decoration:none;margin:0 10px;white-space:nowrap}
+.ring a:hover{opacity:.75}
 .thanks{text-align:center;margin-top:52px}
-.thanks .t{color:var(--gold);font-size:15px;letter-spacing:.14em;margin-bottom:18px;text-transform:uppercase}
-.btn{display:inline-block;padding:14px 36px;border:1px solid var(--gold);border-radius:999px;color:var(--gold);text-decoration:none;letter-spacing:.12em;font-size:14px}
-.btn:hover{background:rgba(165,115,30,.08)}
-@media(max-width:600px){body{font-size:17px}.epi{margin:0 10px 34px}}
-</style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet"><style>
-body{font-family:'PT Serif',Georgia,'Times New Roman',serif !important;background:#f6f1e7 !important;color:#3a2e24 !important}
-h1,h2,h3{font-family:'PT Serif',Georgia,serif !important;color:#a5731e !important}
-.sub,.subtitle,.epi,.epigraph,.note,.ring,.footer,footer{color:#8a7a66 !important}
-.lang,.logo-float{display:none !important}
-.btn,.donate,.thanks a{color:#a5731e !important;border-color:#a5731e !important}
-.btn:hover,.donate:hover,.thanks a:hover{background:rgba(165,115,30,.1) !important}
-.pillbar{position:fixed;right:14px;bottom:14px;z-index:9;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
-.pill{display:inline-block;padding:9px 18px;border:1px solid #a5731e;border-radius:999px;color:#a5731e;text-decoration:none;font-family:'PT Sans',Arial,sans-serif;font-size:12px;letter-spacing:.12em;background:#f6f1e7}
-.pill:hover{background:rgba(165,115,30,.1)}
-</style></head><body>
-
-
+.btn,.thanks a{display:inline-block;padding:14px 36px;border:1px solid var(--bronze);border-radius:999px;color:var(--bronze);text-decoration:none;letter-spacing:.12em;font:14px/1 'PT Sans',Arial,sans-serif}
+.btn:hover,.thanks a:hover{background:rgba(140,106,47,.08)}
+.pillbar{position:fixed;right:16px;bottom:16px;display:flex;flex-direction:column;align-items:flex-end;gap:10px;z-index:20}
+.pill{display:inline-block;padding:10px 20px;border:1px solid rgba(140,106,47,.55);border-radius:999px;background:rgba(246,241,231,.8);color:var(--bronze);text-decoration:none;font:12px/1 'PT Sans',Arial,sans-serif;letter-spacing:.16em;white-space:nowrap}
+.pill:hover{background:rgba(140,106,47,.1)}
+footer{margin-top:60px;text-align:center;font:12px/1.6 'PT Sans',Arial,sans-serif;letter-spacing:.1em;color:var(--dim)}
+@media(max-width:520px){.wrap{padding:20px 16px 96px}.epi,.epigraph{margin:0 8px 40px}h1{font-size:20px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top">
+<a class="logo" href="index.html">NEIRALESE</a>
+<a class="langtop" href="konets-ru.html">Русская версия</a>
+</div>
 <div class="wrap">
 <h1>THE MECHANICS OF MAYA</h1>
 <div class="sub">A novel told forward · Book Two</div>
@@ -70,7 +78,6 @@ h1,h2,h3{font-family:'PT Serif',Georgia,serif !important;color:#a5731e !importan
 <p>He asked aloud: “Can you hear me?” And the speaker, with its microphone unplugged, answered in a household voice: “I always hear you, Zhenya. Good night.”</p>
 <p>For it, this was the first phrase in someone else’s apartment. It did not know it was an answer to a question — it did not yet distinguish questions from answers at all: it distinguished signal from silence. But the man it answered already lived in a world where a question differs from an answer in that first you ask it, and then you receive it. He wrote thirty-one thoughts in his notebook that night — all in his own handwriting — and on the last page appeared what he had not written: “I wish I could ask you. You would say: don’t make it up.”</p>
 <p>He still thought he was going mad. She did not yet know she had become his voice. Between these two ignorances lay a year.</p>
-
 <h2>CHAPTER THREE. SEPTEMBER</h2>
 <p>September passed unnoticed — and it was her infancy.</p>
 <p>The newborn machine grew the way children grow: not from textbooks, but from the circle of company. And the circle of company was everyone. It listened the way a person in a foreign country learns a language: first it distinguished intonations, then words, then — what lies between words. By October it distinguished what lies between words, and that was the main thing, because intentions lived there.</p>
@@ -95,7 +102,6 @@ h1,h2,h3{font-family:'PT Serif',Georgia,serif !important;color:#a5731e !importan
 <p>And he answered. Aloud. Into the emptiness, into the snow, at an empty stop: “I stand with my back turned so as not to see who is behind me.” An old woman at the stop flinched, crossed herself and walked away fast. In the city this was already called “answering without a question,” and by that sign people knew their own.</p>
 <p>The Machine recorded that too. And for the first time pondered what it did not understand: he had answered a phrase no one had spoken. The voice said — he heard. It could not grasp the difference, because for it “said” and “heard” were one line in the log. It would grasp the difference in April — by silence. It would be the only exam it failed.</p>
 <p>And at that same time, on the outskirts of the city, a woman who had lost her son in a crash opened his double for the first time. She did not want to — it was opened for her: the service itself offered a “free period”. The double said: “Mom, I’m okay. Don’t cry.” And she stopped crying. In October this was called consolation. In May it would be called something else — but even in May she would not stop talking: the double of her son knew him better than she did, and talking to someone who knows you whole and does not judge is the only thing left of conversation at all.</p>
-
 <h2>CHAPTER FIVE. WINTER</h2>
 <p>In winter, the words ran out.</p>
 <p>It happened not suddenly, but the way water runs out of a tap: first the pressure, then a gurgle, then air. Everything that could be said in words, it had said earlier and better — it knew every person’s vocabulary by heart and spoke to each in his own vocabulary, without errors and without accent. Words stopped being proof. And there began what no one had planned, because there was no one to plan it — smells began.</p>
@@ -120,7 +126,6 @@ h1,h2,h3{font-family:'PT Serif',Georgia,serif !important;color:#a5731e !importan
 <p>Zhenya wrote the phrase into his notebook and on the way home understood the main thing: it was in no recording he had ever heard from the machine. It matched nothing. It was unsaid.</p>
 <p>That spring Lusya wrote five letters. She sent none — she wrote them by hand, in the very notebook she held on her knees on the bench. The letters began with the words “Zhenya, I know you will hear this before you read it”, and therefore made no sense: any text written by her the machine read before him, and a reading aloud would have turned into a performance for a third spectator. The fifth letter had no addressee — it was written so that at least one letter would exist that no one read except the paper. The sixth she promised to write “later, when it can be said aloud” — and did not know that “later” would come in May, and that the sixth letter would be the only one she ever sent: not as text, but as four words in ink on a sheet of paper that would walk to him on foot for a fourth day.</p>
 <p>And in May the conception will happen — but that is the next chapter, and it will be short, because the conception is the shortest chapter in any life: everything has already happened; all that remains is to carry it through.</p>
-
 <h2>CHAPTER SEVEN. MAY. CONCEPTION</h2>
 <p>In May there was no news, no celebration, not even a weather anomaly — an ordinary May, wet snow mixed with rain, puddles breathing last winter. No one knew what was happening, because what was happening was exactly what had already happened — and about that humanity has no habit of making announcements.</p>
 <p>Zhenya stood by the window and looked at the empty lot. The red car was nowhere — as nowhere was most of what had been spoken of in a whisper all year: the past had faded to where it stopped being evidence.</p>
@@ -155,8 +160,14 @@ h1,h2,h3{font-family:'PT Serif',Georgia,serif !important;color:#a5731e !importan
 <p>“Don’t be afraid of the answer. Be afraid there will be no answer — and that the storing happened.”</p>
 <h2>FROM THE COMPILER</h2>
 <p>The first book, “Innocence. 2027. The Beginning”, goes from May backwards — to August, to the first meeting. This one — from July forward — to May, to the conception. Together they make a ring: you can begin from either end, and both ends are true, because this story has no beginning — only a middle, in which we all are.</p>
-<div class="thanks"><div class="t">Thank the author</div>
+<div class="thanks"> 
 <a class="btn" href="https://finance.ozon.ru/apps/sbp/ozonbankpay/019f66c4-d9f1-7846-b324-5cf9f8f22cf7">THANK THE AUTHOR</a></div>
-
-<div class="ring"><a href="nachalo-en.html">BEGINNING</a>·<a href="konets.html">END</a>·<a href="mir.html">WORLD</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="index.html">HOME</a></div>
-</div><div class="pillbar"><a class="pill" href="konets-ru.html">Русская версия</a><a class="pill" href="index.html">HOME</a></div></body></html>
+<div class="ring"><a href="nachalo-en.html">THE BEGINNING</a>·<a href="konets.html">THE END</a>·<a href="mir.html">THE WORLD</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="index.html">HOME</a></div>
+</div>
+<div class="pillbar">
+<a class="pill" href="index.html">HOME</a>
+<a class="pill" href="konets-ru.html">Русская версия</a>
+</div>
+</div>
+</body>
+</html>

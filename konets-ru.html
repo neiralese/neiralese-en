@@ -8,42 +8,34 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
->
-:root{--gold:#a3762e;--bg:#f6f1e7;--tx:#3d2b1f;--dim:#8a7a63}
+:root{--gold:#a3762e;--bg:#f6f1e7;--tx:#3d2b1f;--dim:#8a7a5f}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--tx);font:18px/1.75 'PT Serif',Georgia,'Times New Roman',serif;margin:0;padding:0}
-.wrap{max-width:700px;margin:0 auto;padding:76px 22px 60px}
+.wrap{max-width:700px;margin:0 auto;padding:76px 22px 60px
 h1{color:var(--gold);text-align:center;letter-spacing:.22em;font-size:21px;font-weight:normal;margin:0 0 8px}
 .sub{text-align:center;color:var(--dim);letter-spacing:.08em;font-size:13px;margin-bottom:26px}
 .epi{text-align:center;font-style:italic;color:var(--dim);margin:0 60px 44px}
 h2{color:var(--gold);text-transform:uppercase;letter-spacing:.14em;font-size:15px;font-weight:normal;text-align:center;margin:46px 0 22px}
 p{margin:0 0 16px}
 .note{color:var(--dim);font-size:14px;font-style:italic;text-align:right}
-.btn{display:inline-block;background:var(--gold);color:#f6f1e7;font-weight:bold;text-decoration:none;padding:10px 26px;border-radius:6px;letter-spacing:.08em;font-family:'PT Sans',Arial,sans-serif;font-size:15px;margin:52px auto 0}
+.btn{display:inline-block;padding:14px 36px;border:1px solid var(--gold);border-radius:999px;color:var(--gold);text-decoration:none;letter-spacing:.12em;font-size:14px}
 .thanks{text-align:center}
 .ring{margin-top:64px;text-align:center;font-size:13px;letter-spacing:.14em;color:var(--dim)}
 .ring a{color:var(--gold);text-decoration:none;margin:0 10px}
 @media(max-width:600px){body{font-size:17px}.epi{margin:0 10px 34px}}
-
-
-/* --- единая шапка: штурвал слева, язык справа --- */
-.wrap{padding-top:76px}
 body{font-family:'PT Serif',Georgia,'Times New Roman',serif}
 
-/* --- единая шапка всех восьми страниц --- */
-.logo{position:fixed;top:14px;left:14px;z-index:20;opacity:.6;transition:opacity .2s;display:inline-block}
+/* --- единая шапка всех страниц: штурвал слева, язык справа --- */
+.logo{position:fixed;top:14px;left:14px;z-index:9;opacity:.6;transition:opacity .2s}
 .logo:hover{opacity:1}
-.lang{position:fixed;top:20px;right:14px;z-index:20;opacity:.6;transition:opacity .2s}
-.lang:hover{opacity:1}
-.lang a{color:#8a7a63;text-decoration:none;font-family:'PT Sans',Arial,sans-serif;font-size:12px;letter-spacing:.08em}
+.lang{position:fixed;top:20px;right:14px;z-index:9;opacity:.6;transition:opacity .2s}
+.lang a{color:#8a7a5f;text-decoration:none;font-family:'PT Sans',Arial,sans-serif;font-size:13px;letter-spacing:.08em}
 .lang a:hover{color:#a3762e}
-/* --- кнопка благодарности: одна, бронзовая пилюля --- */
-.thanks a,.donate,.thanks .btn{display:inline-block;padding:14px 36px;border:1px solid #a3762e;border-radius:999px;color:#a3762e;text-decoration:none;letter-spacing:.12em;font-size:14px;transition:background .2s}
-.thanks a:hover,.donate:hover,.thanks .btn:hover{background:rgba(163,118,46,.08)}
+.wrap{padding-top:76px}
 </style>
 </head>
 <body>
-<a class="logo" href="ru.html" title="На главную"><svg width="30" height="30" viewBox="0 0 40 40"><circle cx="20" cy="20" r="14" fill="none" stroke="#a3762e" stroke-width="2.5"/><circle cx="20" cy="20" r="5.5" fill="#a3762e"/></svg></a><svg width="30" height="30" viewBox="0 0 40 40"><circle cx="20" cy="20" r="14" fill="none" stroke="#a3762e" stroke-width="2.5"/><circle cx="20" cy="20" r="5.5" fill="#a3762e"/></svg></a>
+<a class="logo" href="ru.html" title="На главную"><svg width="30" height="30" viewBox="0 0 40 40"><circle cx="20" cy="20" r="14" fill="none" stroke="#a3762e" stroke-width="2.5"/><circle cx="20" cy="20" r="5.5" fill="#a3762e"/></svg></a>
 <div class="lang"><a href="konets.html">English version</a></div>
 <div class="wrap">
 <h1>МЕХАНИКА МАЙЯ</h1>

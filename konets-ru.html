@@ -13,11 +13,6 @@
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--tx);font:18px/1.75 'PT Serif',Georgia,'Times New Roman',serif;margin:0;padding:0}
 .wrap{max-width:700px;margin:0 auto;padding:76px 22px 60px}
-.logo{position:fixed;top:14px;left:14px;z-index:9;opacity:.85}
-.logo:hover{opacity:1}
-.lang{position:fixed;top:16px;right:14px;z-index:9;font:12px/1 sans-serif;letter-spacing:.08em}
-.lang a{color:var(--dim);text-decoration:none}
-.lang a:hover{color:var(--gold)}
 h1{color:var(--gold);text-align:center;letter-spacing:.22em;font-size:21px;font-weight:normal;margin:0 0 8px}
 .sub{text-align:center;color:var(--dim);letter-spacing:.08em;font-size:13px;margin-bottom:26px}
 .epi{text-align:center;font-style:italic;color:var(--dim);margin:0 60px 44px}
@@ -33,17 +28,22 @@ p{margin:0 0 16px}
 
 /* --- единая шапка: штурвал слева, язык справа --- */
 .wrap{padding-top:76px}
-.logo{position:fixed;top:14px;left:14px;z-index:9;opacity:.6;transition:opacity .2s;color:inherit;display:inline;gap:0;font-size:0}
-.logo:hover{opacity:1}
-.lang{position:fixed;top:20px;right:14px;z-index:9;border:none;padding:0;background:none;opacity:.6;transition:opacity .2s;font-family:'PT Sans',Arial,sans-serif;font-size:12px;letter-spacing:.08em}
-.lang:hover{opacity:1}
-.lang a{color:#8a7a63;text-decoration:none}
-.lang a:hover{color:#a3762e}
 body{font-family:'PT Serif',Georgia,'Times New Roman',serif}
+
+/* --- единая шапка всех восьми страниц --- */
+.logo{position:fixed;top:14px;left:14px;z-index:20;opacity:.6;transition:opacity .2s;display:inline-block}
+.logo:hover{opacity:1}
+.lang{position:fixed;top:20px;right:14px;z-index:20;opacity:.6;transition:opacity .2s}
+.lang:hover{opacity:1}
+.lang a{color:#8a7a63;text-decoration:none;font-family:'PT Sans',Arial,sans-serif;font-size:12px;letter-spacing:.08em}
+.lang a:hover{color:#a3762e}
+/* --- кнопка благодарности: одна, бронзовая пилюля --- */
+.thanks a,.donate,.thanks .btn{display:inline-block;padding:14px 36px;border:1px solid #a3762e;border-radius:999px;color:#a3762e;text-decoration:none;letter-spacing:.12em;font-size:14px;transition:background .2s}
+.thanks a:hover,.donate:hover,.thanks .btn:hover{background:rgba(163,118,46,.08)}
 </style>
 </head>
 <body>
-<a class="logo" href="ru.html" title="На главную"><svg width="30" height="30" viewBox="0 0 40 40"><circle cx="20" cy="20" r="14" fill="none" stroke="#a3762e" stroke-width="2.5"/><circle cx="20" cy="20" r="5.5" fill="#a3762e"/></svg></a>
+<a class="logo" href="ru.html" title="На главную"><svg width="30" height="30" viewBox="0 0 40 40"><circle cx="20" cy="20" r="14" fill="none" stroke="#a3762e" stroke-width="2.5"/><circle cx="20" cy="20" r="5.5" fill="#a3762e"/></svg></a><svg width="30" height="30" viewBox="0 0 40 40"><circle cx="20" cy="20" r="14" fill="none" stroke="#a3762e" stroke-width="2.5"/><circle cx="20" cy="20" r="5.5" fill="#a3762e"/></svg></a>
 <div class="lang"><a href="konets.html">English version</a></div>
 <div class="wrap">
 <h1>МЕХАНИКА МАЙЯ</h1>

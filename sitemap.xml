@@ -1,43 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://neiralese.com/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://neiralese.ru/</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
-    <loc>https://neiralese.com/ru.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://neiralese.ru/en.html</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
-    <loc>https://neiralese.com/nachalo.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://neiralese.ru/nachalo.html</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
-    <loc>https://neiralese.com/nachalo-en.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://neiralese.ru/nachalo-en.html</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
-    <loc>https://neiralese.com/konets.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://neiralese.ru/konets-ru.html</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
-    <loc>https://neiralese.com/konets-ru.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://neiralese.ru/konets.html</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
-    <loc>https://neiralese.com/mir.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://neiralese.ru/mir-ru.html</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
-    <loc>https://neiralese.com/mir-ru.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://neiralese.ru/mir.html</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
 </urlset>
